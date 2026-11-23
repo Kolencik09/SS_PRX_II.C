@@ -13,3 +13,4 @@ https://Kolencik09.github.io/SS_PRX_II.C/03_tema/moja_stranka_index.html
 - základnú schému HTML dokumentu (DOCTYPE, html, head, body)
 - význam <title>, charset="UTF-8" a lang="sk"
 - publikovanie stránky cez GitHub Pages
+- (vlastny miniprojekt) https://Kolencik09.github.io/SS_PRX_II.C/03_tema/moja_stranka_index.html /08_tema/Projekt_sport.html
